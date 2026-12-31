@@ -1,0 +1,20 @@
+{
+  "id": "./index.html",
+  "name": "BAKHTAWER HOTEL — Where Taste Meets Tradition",
+  "short_name": "Bakhtawer",
+  "description": "Thoughtful Pakistani flavours, live-fire grills, and warm hospitality.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
